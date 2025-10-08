@@ -1,2 +1,2 @@
-# vnj-ng
-work and earn
+# vv-ng
+Work and Earn
